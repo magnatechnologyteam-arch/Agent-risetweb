@@ -50,9 +50,9 @@
     },
     "a09": {
       "site": "",
-      "status": "working",
+      "status": "done",
       "task": "Ringkasan harian 2026-11-29",
-      "updated": "2026-11-29T10:30:00.592Z"
+      "updated": "2026-11-29T10:30:09.423Z"
     },
     "a10": {
       "site": "",
@@ -304,6 +304,11 @@
     }
   },
   "log": [
+    {
+      "ts": "2026-11-29T10:30:09.492Z",
+      "agent": "a09",
+      "text": "Ringkasan harian 2026-11-29 selesai (draf, groq/openai/gpt-oss-120b)"
+    },
     {
       "ts": "2026-11-28T10:30:26.327Z",
       "agent": "a09",
